@@ -41,9 +41,10 @@ export default function Home() {
             </p>
 
             <p className="text-gray-700 leading-relaxed">
-              I am an HCI researcher working to reimagine computing as a collaborator in physical life.
-              My work explores embedded assistance, an approach that integrates intelligent feedback directly into the spaces and tools where action happens by using computer vision, large language models, and augmented reality.
-              I aim to help people learn, move, and engage more joyfully with the physical world.
+              I am an HCI researcher exploring activity-aware embedded assistants that integrate support into the physical world and the flow of everyday activity.
+              I investigate how what people are doing, trying to understand, and attending to should shape the content, timing, and representation of assistance.
+              Combining augmented reality, computer vision, and AI, I design interfaces that ground guidance in relevant objects and spaces, help people notice task mismatches, and adapt information delivery to ongoing attention.
+              My goal is to make assistance easy to understand and act on when useful, and easy to ignore when people want to stay focused—helping them learn, work, and engage with the physical world.
             </p>
           </div>
         }
@@ -62,7 +63,7 @@ export default function Home() {
         <h2 className="text-lg font-bold">News</h2>
         
         <div className="space-y-0">
-          {news.slice(0, 3).map((item, idx) => (
+          {news.slice(0, 2).map((item, idx) => (
             <News key={idx} {...item} />
           ))}
         </div>
