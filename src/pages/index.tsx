@@ -41,10 +41,10 @@ export default function Home() {
             </p>
 
             <p className="text-gray-700 leading-relaxed">
-              I am an HCI researcher exploring activity-aware embedded assistants that integrate support into the physical world and the flow of everyday activity.
-              I investigate how what people are doing, trying to understand, and attending to should shape the content, timing, and representation of assistance.
-              Combining augmented reality, computer vision, and AI, I design interfaces that ground guidance in relevant objects and spaces, help people notice task mismatches, and adapt information delivery to ongoing attention.
-              My goal is to make assistance easy to understand and act on when useful, and easy to ignore when people want to stay focused—helping them learn, work, and engage with the physical world.
+              I am an HCI researcher exploring <strong>activity-aware embedded assistants</strong> that bring support into the physical world and the flow of everyday activity.
+              I investigate how people&apos;s activities, goals, and attention should shape the content, timing, and representation of assistance.
+              Combining augmented reality, computer vision, and AI, I design interfaces that embed guidance in relevant objects and spaces, help people recognize mismatches between intended and actual task states, and adapt information delivery to their attention.
+              My goal is to help people learn and work in the physical world through assistance that is easy to understand and act on when useful, and easy to ignore when they want to stay focused.
             </p>
           </div>
         }
